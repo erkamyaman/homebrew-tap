@@ -5,23 +5,23 @@ class RustAnything < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/erkamyaman/rust-anything/releases/download/v5.3.0/rust-anything-v5.3.0-aarch64-apple-darwin.tar.gz"
-      sha256 "16160431df699e067cf07892262de4cd5c4578f2225bddbaba841d2ee2f3485c"
+      url "https://github.com/erkamyaman/rust-anything/releases/download/v5.3.1/rust-anything-v5.3.1-aarch64-apple-darwin.tar.gz"
+      sha256 "15c3324a5a2b10aa80e6a131fa5b994c4843848dd75c91574c8fd190ab171b93"
     end
     on_intel do
-      url "https://github.com/erkamyaman/rust-anything/releases/download/v5.3.0/rust-anything-v5.3.0-x86_64-apple-darwin.tar.gz"
-      sha256 "f6de6073d0585757e26cc1599cd34676efe3a90834024f2aa89e55fac307651a"
+      url "https://github.com/erkamyaman/rust-anything/releases/download/v5.3.1/rust-anything-v5.3.1-x86_64-apple-darwin.tar.gz"
+      sha256 "8f0cc1eca2725866bc34c7db9f0ed9db452f5115bf0819b0afd59ee716ff7667"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/erkamyaman/rust-anything/releases/download/v5.3.0/rust-anything-v5.3.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "9897fcd706c2ba3ce14b94cb2b59293034a8b1a1d1b606b47ad6ef800ed9117d"
+      url "https://github.com/erkamyaman/rust-anything/releases/download/v5.3.1/rust-anything-v5.3.1-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "1d0c74d03be6b5dcb786929aac32e85827769ad3d4d3cbd405a5698bafc0a9b5"
     end
     on_intel do
-      url "https://github.com/erkamyaman/rust-anything/releases/download/v5.3.0/rust-anything-v5.3.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "e78788844262f0e05533bfd6448152e95b6f1a11afd88ba37aa4bbc54cc8b2ba"
+      url "https://github.com/erkamyaman/rust-anything/releases/download/v5.3.1/rust-anything-v5.3.1-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "65ac50b4a4b54017cf87c229e91946745cf5f8a5fedd94775e8b6b249ac3b8cc"
     end
   end
 
